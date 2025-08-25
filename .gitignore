@@ -1,0 +1,42 @@
+# Local development
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Backend
+backend/vendor/
+backend/composer.lock
+backend/runtime/
+backend/web/assets/
+backend/tests/_output/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Docker
+docker-data/
